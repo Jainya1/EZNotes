@@ -1,0 +1,2 @@
+# EZNotes
+Note taking app 
